@@ -1,6 +1,6 @@
 {
   "url": "http://panell.ziperr.my.id:2084",
-  "maintenance": true,
+  "maintenance": "false",
   "title": "Sedang Perbaikan",
   "message": "Silakan coba beberapa saat lagi.",
   "estimasi": "Tunggu perbaikan selesai",
